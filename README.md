@@ -46,3 +46,4 @@ An interactive executive dashboard designed to track patient demand, billing per
 ---
 
 ## 📸 Dashboard Preview
+https://github.com/swatibarnwal-02/Healthcare-Executive-Dashboard/blob/main/Healthcare_Executive.png
